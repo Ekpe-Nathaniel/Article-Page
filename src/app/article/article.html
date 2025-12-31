@@ -1,0 +1,9 @@
+<div class="article-container" *ngIf="article">
+  <a routerLink="/articles" class="back-button">← Back to Articles</a>
+  <h1>{{ article.title }}</h1>
+  <p class="date">{{ article.datePosted | date: 'longDate' }}</p>
+  <img [src]="article.imageUrl" [alt]="article.title" class="article-image">
+  <div class="article-content">
+    <p>{{ article.description }}</p>
+  </div>
+</div>

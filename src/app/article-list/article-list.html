@@ -1,0 +1,11 @@
+<h3> BLOGS OF THE DAY</h3>
+<div class="article-grid">
+    <div *ngFor="let article of articles" class="article-card">
+    <img [src]="article.imageUrl" [alt]="article.title">
+    <h4>{{ article.title }}</h4>
+    <p>{{ article.description }}</p>
+    <p><small>Published on: {{article.datePosted}}</small></p>
+    <a [routerLink]="['/article', article.id]" class="read-more">Read More</a>
+    </div>
+    
+</div>
